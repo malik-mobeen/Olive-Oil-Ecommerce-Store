@@ -1,0 +1,5 @@
+@model List<Store.Models.OliveOil>
+<h1>Olive Oil Catalogue</h1>
+@foreach (var oil in Model) {
+    <p>@oil.Name - @oil.VolumeMl ml - PKR @oil.Price</p>
+}
